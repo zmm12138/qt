@@ -1,0 +1,26 @@
+description: Ultralytics best model trained on C:/Users/96089/PycharmProjects/zyx_tool_datasets/data.yaml
+author: Ultralytics
+date: '2026-04-24T09:37:03.492168'
+version: 8.3.223
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: red
+  1: yellow
+  2: green
+  3: 'off'
+  4: wait_on
+args:
+  batch: 1
+  fraction: 1.0
+  half: false
+  int8: true
+  dynamic: false
+  nms: false
+channels: 3

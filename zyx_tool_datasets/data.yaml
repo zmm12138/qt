@@ -1,0 +1,13 @@
+# 数据集的绝对路径
+path: C:/Users/96089/PycharmProjects/zyx_tool_datasets/YOLO_split
+
+# 训练集和验证集的图片目录（都指向同一个文件夹即可）
+train: images/train
+val: images/val
+test: images/test
+
+# 类别数量
+nc: 5
+
+# 类别名称
+names: ['red', 'yellow', 'green', 'off', 'wait_on']
